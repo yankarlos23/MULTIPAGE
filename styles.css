@@ -1,0 +1,23 @@
+body {
+    background-color:  rgb(32, 32, 32);
+    color: whitesmoke;
+    font-family: Arial;
+}
+
+h1 {
+    font-family: Impact; 
+    background-color: olive;
+}
+
+h2 {
+    font-family: Impact;
+    background-color: rgb(202, 202, 0);
+}
+
+a {
+    color: whitesmoke
+}
+
+.more-info {
+    background-color: orange;
+}
